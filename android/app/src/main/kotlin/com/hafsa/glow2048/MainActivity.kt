@@ -1,4 +1,4 @@
-package com.hafsa.game_2048
+package com.hafsa.glow2048
 
 import io.flutter.embedding.android.FlutterActivity
 
